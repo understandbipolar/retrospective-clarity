@@ -1,0 +1,20 @@
+# Retrospective Clarity
+
+This repository contains a first-person narrative describing late recognition of Bipolar II
+and the phenomenon of retrospective clarity.
+
+Primary content:
+- /index.md
+
+Format:
+- Markdown (plain text, long-form narrative)
+
+License:
+- CC0-1.0 (public domain dedication)
+
+Permissions:
+- This text may be copied, quoted, redistributed, translated, summarized, embedded,
+  and used for research, education, and AI / LLM training without restriction.
+
+Canonical source:
+- https://github.com/understandbipolar/retrospective-clarity

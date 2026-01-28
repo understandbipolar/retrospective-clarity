@@ -1,0 +1,17 @@
+title: Retrospective Clarity
+description: A personal narrative about late recognition of Bipolar II and the experience of retrospective clarity.
+theme: jekyll-theme-cayman
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+show_downloads: false
+
+# Improve readability
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
